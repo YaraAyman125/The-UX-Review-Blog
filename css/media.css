@@ -1,0 +1,241 @@
+
+
+
+
+
+@media screen and (max-width: 1280px){
+    .nav-bar .links , .subscribe{
+        display: none;
+    }
+
+
+.menu-icon {
+    display: block;
+  }
+
+
+ #menu:checked ~ .sidebar {
+  right: 0;
+}
+
+#menu:checked ~ .overlay {
+    display: block;
+}
+
+
+
+}
+
+
+
+
+
+
+
+@media screen and (min-width: 1024px) and (max-width: 1279px){
+
+    .auther{
+        width: 50%;
+    }
+
+    
+}
+
+
+
+
+
+
+@media screen and (max-width: 1023px){
+
+
+
+    .main-des , .hero-img{
+        width: 100%;
+    }
+
+    .latest-articles-section .latest-articles{
+        width: 100%;
+    }
+    .trend{
+        width: 100%;
+    }
+
+    .latest-articles-section .latest-articles .article .aticles-data-flex{
+        display: block;
+    }
+
+    .latest-articles .article .article-img{
+        width: 50%;
+    }
+
+    .latest-articles-section .latest-articles .article , .latest-articles .article .article-details{
+        padding-left: 5px;
+    }
+
+    .latest-articles .article .article-details .article-info{
+        flex-direction: column;
+    }
+
+    .fresh-content{
+        display: none;
+    }
+
+    .more-articles{
+        margin-bottom: 40px;
+    }
+
+
+
+    .auther{
+        width: 100%;
+    }
+
+    .join-us , .rebels-reviews{
+        width: 100%;
+    }
+
+
+
+}
+
+
+
+@media screen and (max-width: 480px){
+
+    .join-us h3{
+        font-size: 26px;
+    }
+
+    .join-us p{
+        font-size: 16px;
+    }
+    .benfits span{
+        font-size: 14px;
+    }
+
+    .benfits i{
+        padding: 8px 16px ;
+
+    }
+
+
+    .rebels-reviews h3{
+        font-size: 22px;
+    }
+
+    .reviewer .reviewer-info .name{
+    font-size: 14px;
+    
+}
+
+.reviewer .reviewer-info .title{
+    color: #525252;
+    font-size: 10px;
+    margin-top: 0;
+
+}
+
+.review p{
+    font-size: 14px;
+}
+
+.join-section .join-us button{
+    font-size: 16px;
+    padding: 10px;
+}
+
+
+
+}
+
+
+
+
+
+
+@media screen and (max-width: 767px) {
+     
+    .hero-section .main-des h1{
+        font-size: 50px;
+    }
+    .hero-section .main-des p{
+        font-size: 20px;
+    }
+
+
+
+    .hero-section button{
+        padding: 15px;
+        font-size: 14px;
+        margin-bottom: 40px;
+    }
+
+
+
+    .last-section .ux-review
+    {
+        width: 100%;
+
+    } 
+    .last-section .main-categories {
+        width: 100%;
+        padding-inline: 0;
+    } 
+    .last-section .newsletter 
+    {
+        width: 100%;
+    }
+
+    .last-section .ux-review i{
+        font-size: 15px;
+        padding: 10px 12px;
+    }
+
+    .last-section .ux-review span {
+        font-size: 20px;
+    }
+
+    .last-section h2{
+        font-weight: 800;
+        font-size: 18px;
+    }
+
+    .last-section .ux-review p , .last-section .newsletter p{
+        font-size: 16px;
+    }
+
+    .last-section .main-categories ul li{
+        font-size: 16px;
+    }
+
+    .footer{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer p , .footer .setting a{
+        font-size: 12px;
+    }
+}
+
+
+
+
+@media screen and (min-width: 768px) and (max-width: 1023px){
+
+    .last-section .ux-review
+    {
+        width: 100%;
+
+    } 
+    .last-section .main-categories {
+        width: 30%;
+        padding-left: 0;
+    } 
+    .last-section .newsletter 
+    {
+        width: 70%;
+    }
+
+}
